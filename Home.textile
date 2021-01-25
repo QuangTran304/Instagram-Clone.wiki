@@ -5,17 +5,20 @@ MEETING 1:
 Date : January 24th, 2021.      
 Meeting time : 6:06 pm - 7:30 pm.
 
+**Achieved**
 
 * Team Leader chosen: Quang Tran.
-
-
 
 * Created a google sheets document to write the different tasks to do. 
 
 * Assigned the user stories and tasks.  
-**Goal**: Everyone should revise and learn REACT, Node.js and Javascript by the 31st of January. 
 
-Created a white board with all the different features our instagram might have : https://web.collaboard.app/acceptProjectInvitation?token=XvI%2FaSI9VPAkZQu7PMkZu6ZHKbMEOA3MKzZ1zAo%2BsCz7QpdEtxH5JXSLEoGxOv5LCLf1MkBvVLMpwml%2BVTRVINuIA3CF4CSJfs4TpBTHhCBM0Tx24HzBcYWc8zn2yDky
+* Created a white board with all the different features our instagram might have. 
+
+**Goal**
+
+* Everyone should revise and learn REACT, Node.js and Javascript by the 31st of January. 
+
 
 All the meetings are on Sunday nights at 6 pm. 
  
