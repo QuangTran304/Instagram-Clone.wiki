@@ -13,4 +13,4 @@ Created a white board with all the different features our instagram might have :
 
 All the meetings are on Sunday nights at 6 pm. 
 
-end meeting: 7:24
+end meeting: 7:30 pm.
