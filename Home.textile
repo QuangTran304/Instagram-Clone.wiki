@@ -1,6 +1,6 @@
 Welcome to the Instagram-Clone wiki!
 
-MEETING 1: 
+h2. MEETING 1: 
 
 Date : January 24th, 2021.      
 Meeting time : 6:06 pm - 7:30 pm.
@@ -19,6 +19,7 @@ Meeting time : 6:06 pm - 7:30 pm.
 
 * Everyone should revise and learn REACT, Node.js and Javascript by the 31st of January. 
 
-
-All the meetings are on Sunday nights at 6 pm. 
+<p><br /><br />
+All the meetings are on Sunday nights at 6 pm.
+</p>
  
