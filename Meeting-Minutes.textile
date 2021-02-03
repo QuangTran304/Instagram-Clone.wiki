@@ -1,6 +1,6 @@
 Welcome to the Instagram-Clone wiki!
 <p>
-All the meetings are on Sunday nights at 6 pm. Meetings will now be hosted on zoom: <a href="https://us04web.zoom.us/j/79259067541?pwd=UFF5TnpQVFdzY3g3eWdxbTBSTjNHdz09">click here</a>.
+All the meetings are on Sunday nights at 6 pm. Meetings will now be hosted on Microsoft Teams. 
 </p>
 
 h2. MEETING 1: 
@@ -61,9 +61,14 @@ Mélina Deneuve (40153103).
 
 * N/A
 
-**Goal**
+**Goals**
+
+These are goals to achieve for the next meeting
 
 * Finish watching lectures by Tuesday/Wednesday
+* Make <b>commits</b> as they are required for first sprint with <i>meaning</I>
+* Add GitHub username next to student ID
+* Send Tushar your Microsoft Teams email ID
 * Figure out a new way to communicate efficiently
 
 **Take Away**
