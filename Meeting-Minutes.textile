@@ -79,5 +79,39 @@ These are goals to achieve for the next meeting
 
 Wednesday, Feb 3rd 6:00PM (temp mid-week meeting)
 
+h2. MEETING 3: 
 
- 
+Date : February 3rd, 2021.      
+Meeting time : 6:02 pm - 8:32 pm.
+
+
+**Attendees** 
+
+Corinne Beaudoin-Pellerin (40121353)
+Anonna Chowdhury (40127606)
+Nareg Mouradian (40044254)
+Shahd Yousef (40114313)
+Tushar Raval (40124664)
+Mélina Deneuve (40153103)
+
+**Previous Goals Achieved**
+
+* Finish watching lectures by Tuesday/Wednesday
+* Send Tushar your Microsoft Teams email ID
+* Figure out a new way to communicate efficiently
+* Make <b>commits</b> as they are required for first sprint with <i>meaning</I>
+* Add GitHub username next to student ID
+
+**Achieved**
+
+* Fixed all user stories
+* Set Story points for user stories with a vote
+* Assign pull requests to members
+* Have one commit with an issue
+* Review pull request 
+
+**Goals**
+
+**Next meeting**
+
+Saturday, Feb 7th @ 6:00PM
