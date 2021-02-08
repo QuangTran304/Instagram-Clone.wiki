@@ -111,7 +111,43 @@ Mélina Deneuve (40153103)
 * Review pull request 
 
 **Goals**
+* Create User Stories for each Epic Stories
+* Start planning Sprint 2
 
 **Next meeting**
 
 Saturday, Feb 7th @ 6:00PM
+
+h2. MEETING 4: 
+
+Date : February 7th, 2021.      
+Meeting time : 6:00 pm - 6:47 pm.
+
+
+**Attendees** 
+
+Corinne Beaudoin-Pellerin (40121353)
+Anonna Chowdhury (40127606)
+Nareg Mouradian (40044254)
+Quang Tran (27740654)
+Shahd Yousef (40114313)
+
+**Previous Goals Achieved**
+
+* Created User Stories under the Epic Stories
+* Put an Epic Story under Sprint 2
+
+**Achieved**
+
+* Discussed what CI to use (decided to go with Travis)
+* Planned everything that needs to be done for Sprint 2
+* Created tasks for an Epic Story and put them under Sprint 2
+
+**Goals**
+
+* Set Story Points for the tasks that have been created
+* Assign tasks to team members
+
+**Next meeting**
+
+TBD
