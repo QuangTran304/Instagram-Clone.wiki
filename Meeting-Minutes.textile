@@ -140,14 +140,17 @@ Shahd Yousef (40114313)
 **Achieved**
 
 * Discussed what CI to use (decided to go with Travis)
+* Discussed what tools we should use to speed up our workflow.
 * Planned everything that needs to be done for Sprint 2
 * Created tasks for an Epic Story and put them under Sprint 2
 
 **Goals**
 
 * Set Story Points for the tasks that have been created
+* Make Nav bar to our Instagram app
+* Make a post template (with hardcoded data) to visual how the end result may look.
 * Assign tasks to team members
 
 **Next meeting**
 
-TBD
+Sunday Feb 14th, 2021 @ 6:00PM
