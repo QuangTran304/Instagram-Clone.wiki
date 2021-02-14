@@ -154,3 +154,35 @@ Shahd Yousef (40114313)
 **Next meeting**
 
 Sunday Feb 14th, 2021 @ 6:00PM
+
+h2. MEETING 5: 
+
+Date : February 14th, 2021.      
+Meeting time : 5:57 pm - 6:55 pm.
+
+
+**Attendees** 
+
+Corinne Beaudoin-Pellerin (40121353)
+Anonna Chowdhury (40127606)
+Nareg Mouradian (40044254)
+Quang Tran (27740654)
+Tushar Raval (40124664)
+Mélina Deneuve (40153103)
+
+**Previous Goals Achieved**
+
+* Make Nav bar to our Instagram app
+* Make a post template (with hardcoded data) to visual how the end result may look
+
+**Achieved**
+
+* Set Story Points for the tasks that have been created (using planningpoker.com)
+
+**Goals**
+
+* Finish all tasks!
+
+**Next meeting**
+
+Tuesday Feb 16th, 2021 @ 8:00PM
