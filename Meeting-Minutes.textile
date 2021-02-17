@@ -190,7 +190,7 @@ Tuesday Feb 16th, 2021 @ 8:00PM
 h2. MEETING 6: 
 
 Date : February 16th, 2021.      
-Meeting time : 8:00 pm - 9:00 pm.
+Meeting time : 8:00 pm - 9:03 pm.
 
 
 **Attendees** 
@@ -215,9 +215,13 @@ Mélina Deneuve (40153103)
 
 **Goal**
 
-* Finish our tasks for the "old" deadline and communicate !
+* Finish our tasks for the "old" deadline so that we can have time to prepare for our finals!
 
-* Create new tasks for the 2nd sprint
+* Create a post upload form that allows users to create post visually & intuitively.
+
+* Create new tasks for the 2nd Sprint.
+
+* Communicate if you can or cannot work on the task. Simply let others know.
 
 **Next meeting**
 
