@@ -17,7 +17,7 @@ Nareg Mouradian (40044254)
 Quang Tran (27740654)
 Shahd Yousef (40114313)
 Tushar Raval (40124664)
-Mélina Deneuve (40153103).
+Mélina Deneuve (40153103)
 
 
 **Achieved**
@@ -51,7 +51,7 @@ Anonna Chowdhury (40127606)
 Nareg Mouradian (40044254)
 Quang Tran (27740654)
 Tushar Raval (40124664)
-Mélina Deneuve (40153103).
+Mélina Deneuve (40153103)
 
 **Previous Goals Achieved**
 
@@ -242,6 +242,7 @@ Anonna Chowdhury (40127606)
 Nareg Mouradian (40044254)
 Shahd Yousef (40114313)
 Mélina Deneuve (40153103)
+Tushar Raval (40124664)
 
 
 **Achieved**
