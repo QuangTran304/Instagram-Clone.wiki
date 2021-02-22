@@ -226,3 +226,36 @@ Mélina Deneuve (40153103)
 **Next meeting**
 
 Sunday February 21th, 2021 @ 6:00PM
+
+
+
+h2. MEETING 7: 
+
+Date : February 21st, 2021.      
+Meeting time : 6:00 pm - 9:00 pm.
+
+
+**Attendees** 
+
+Corinne Beaudoin-Pellerin (40121353)
+Anonna Chowdhury (40127606)
+Nareg Mouradian (40044254)
+Shahd Yousef (40114313)
+Mélina Deneuve (40153103)
+
+
+**Achieved**
+
+* Talking about implementing Firebase for SignUp, SignIn and CreatePost. 
+
+* Implementing Firebase for Signup and SignIn. 
+
+**Goal**
+
+* Create a post upload form that allows users to create post visually & intuitively using Firebase for Sprint 2. 
+
+* Communicate if you can or cannot work on the task. Simply let others know.
+
+**Next meeting**
+
+Sunday February 22nd, 2021 @ 2:00PM
