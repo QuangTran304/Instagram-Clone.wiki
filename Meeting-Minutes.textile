@@ -259,4 +259,33 @@ Tushar Raval (40124664)
 
 **Next meeting**
 
-Sunday February 22nd, 2021 @ 2:00PM
+Sunday February 28nd, 2021 @ 6:00PM
+
+h2. MEETING 7: 
+
+Date : February 28st, 2021.      
+Meeting time : 5:59 pm -  pm.
+
+
+**Attendees** 
+
+Corinne Beaudoin-Pellerin (40121353)
+Anonna Chowdhury (40127606)
+Nareg Mouradian (40044254)
+Quang Tran (27740654)
+Shahd Yousef (40114313)
+Tushar Raval (40124664)
+Mélina Deneuve (40153103)
+
+**Achieved**
+
+* Talked about assigning tasks 
+
+**Goal**
+
+* Assign tasks for this coming sprint
+* Work on finishing and updating signup page
+* Merge sign up/in page to main with Tushar and Quang 
+
+**Next meeting**
+
