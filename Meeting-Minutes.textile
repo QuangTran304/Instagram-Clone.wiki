@@ -320,3 +320,33 @@ Mélina Deneuve (40153103)
 
 * Sunday, as habitual.
 
+h2. MEETING 7: 
+
+Date : March 7th, 2021.      
+Meeting time : 6:15 pm - 7 pm.
+
+**Attendees** 
+
+Corinne Beaudoin-Pellerin (40121353)
+Anonna Chowdhury (40127606)
+Nareg Mouradian (40044254)
+Quang Tran (27740654)
+Shahd Yousef (40114313)
+Mélina Deneuve (40153103)
+Tushar Raval (40124664)
+
+**Achieved**
+
+* Talked about fixing bugs on app
+
+**Goal**
+
+* Work on bugs sign in page
+* Start commenting feature
+* Try your best with all midterms and stuff
+* Work on profile - try to finish 
+* create test framework - use **jest** for react testing
+
+**Next meeting**
+
+* Sunday, as habitual.
