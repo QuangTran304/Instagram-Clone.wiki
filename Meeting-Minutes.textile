@@ -350,3 +350,37 @@ Tushar Raval (40124664)
 **Next meeting**
 
 * Sunday, as habitual.
+
+h2. MEETING 11: 
+
+Date : March 16th, 2021.      
+Meeting time : 8:15 pm - 9:30 pm
+
+**Attendees** 
+
+Corinne Beaudoin-Pellerin (40121353)
+Anonna Chowdhury (40127606)
+Nareg Mouradian (40044254)
+Shahd Yousef (40114313)
+Mélina Deneuve (40153103)
+Tushar Raval (40124664)
+
+**Achieved**
+
+* Talked about finishing stuff for this sprint 
+* Made displayName for username on firebase to work with login page (Tushar)
+* Plan for next sprint 
+* Closed old sprint tasks that were completed
+* Cleaned up GitHub page
+* Voted on PlanningPoker for new created tasks
+
+**Goal**
+
+* Finish making block diagrams (Mélina)
+* User following (Shahd, Mélina)
+* Work on commenting using peer programming (everyone else)
+* Refresh page bug fix (Tushar, and whoever else can help)
+
+**Next meeting**
+
+* Sunday, as habitual.
