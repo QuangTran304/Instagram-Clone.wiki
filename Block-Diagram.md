@@ -1,1 +1,1 @@
-![](file:///Users/anonnachowdhury/Downloads/Instagrill.jpg)
+![](https://firebasestorage.googleapis.com/v0/b/instagram-clone-1edb8.appspot.com/o/images%2FInstagrill.jpg?alt=media&token=b70e21f5-8c60-4219-9f29-8b747981415d)
