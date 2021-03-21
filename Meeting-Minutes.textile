@@ -384,3 +384,50 @@ Tushar Raval (40124664)
 **Next meeting**
 
 * Sunday, as habitual.
+
+h2. MEETING 12: 
+
+Date : March 21th, 2021.      
+Meeting time : 5:45 pm - 6:45 pm
+
+**Attendees** 
+
+Corinne Beaudoin-Pellerin (40121353)
+Anonna Chowdhury (40127606)
+Nareg Mouradian (40044254)
+Shahd Yousef (40114313)
+Mélina Deneuve (40153103)
+Tushar Raval (40124664)
+Quang Tran (27740654)
+*FULL HOUSE HELL YEAH*
+
+**Achieved**
+
+* Talked about final report and presentation 
+* Presentation: Corinne 
+* Final Report: Mélina
+
+**Goal**
+
+* Presentation Slides for next Sunday: Corinne
+* Final Report 2 weeks from now: Mélina
+* Will demonstrate all code on Tuesday night
+* Quang will demonstrate JEST
+
+**New Features**
+
+* Profile page: Images will show the post when clicked on, pop-up or page (Quang, Shahd, Nareg)
+* Follow button/Component: Move from home page to profile page (Quang, Shahd, Nareg)
+* Profile Picture: Will have a profile image (Quang, Shahd, Nareg, Backup: Tushar)
+* Like Button: Each user can like the photo only once (Anonna, Corinne, Tushar)
+* Sidebar for follow: Profile pictures, users, follow button 
+* Comments: View all comments instead of showing all comments, show number of comments (Comment counter or comments.length) (Anonna, Tushar)
+
+**Comments/Thoughts**
+* Sidebar for follow with all users / users suggested
+* Sidebar: maybe just icon for person, place to bring to profile page, continues with scroll 
+* Mobile version 2 ways: button for all users or show on top as icons 
+
+**Next meeting**
+
+* Tuesday, March 23rd, 8:30 pm 
