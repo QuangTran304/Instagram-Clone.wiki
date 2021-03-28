@@ -431,3 +431,59 @@ Quang Tran (27740654)
 **Next meeting**
 
 * Tuesday, March 23rd, 8:30 pm 
+
+h2. MEETING 13: 
+
+Date : March 23rd, 2021.      
+Meeting time : 8:30 pm - 10:00 pm
+
+**Attendees** 
+
+Corinne Beaudoin-Pellerin (40121353)
+Anonna Chowdhury (40127606)
+Nareg Mouradian (40044254)
+Shahd Yousef (40114313)
+Mélina Deneuve (40153103)
+Tushar Raval (40124664)
+Quang Tran (27740654)
+
+**Achieved**
+
+* Showed how to implement tests for each code
+
+**Goal**
+
+* Keep working on individual tasks!
+
+**Next meeting**
+
+* Sunday, as usual. 
+
+h2. MEETING 14: 
+
+Date : March 28th, 2021.      
+Meeting time : 6:00 pm - 7:45 pm
+
+**Attendees** 
+
+Corinne Beaudoin-Pellerin (40121353)
+Anonna Chowdhury (40127606)
+Nareg Mouradian (40044254)
+Shahd Yousef (40114313)
+Mélina Deneuve (40153103)
+Tushar Raval (40124664)
+Quang Tran (27740654)
+*FULL HOUSE HELL YEAH*
+
+**Achieved**
+
+* Showed presentation and everything that has been completed (Corinne)
+* Code walkthrough for all core features 
+
+**Goal**
+
+* Keep working on individual tasks and show what has been worked on for Wednesday!
+
+**Next meeting**
+
+* Wednesday, March 31rd, 8:30 pm
