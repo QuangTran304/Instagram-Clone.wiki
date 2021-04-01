@@ -487,3 +487,31 @@ Quang Tran (27740654)
 **Next meeting**
 
 * Wednesday, March 31rd, 8:30 pm
+
+h2. MEETING 15: 
+
+Date : March 31th, 2021.      
+Meeting time : 8:30 pm - 9:30 pm
+
+**Attendees** 
+
+Corinne Beaudoin-Pellerin (40121353)
+Anonna Chowdhury (40127606)
+Nareg Mouradian (40044254)
+Quang Tran (27740654)
+Shahd Yousef (40114313)
+Mélina Deneuve (40153103)
+
+**Achieved**
+
+* Show our progress, what we have done in the past several days: (Profile page, Like feature, Final report, Final Presentation).
+* Discussed about the final report: Top components to pick, Class UML, Unit tests, Acceptance test, App architecture diagram, Comment on Github that confirms the acceptance test.
+
+**Goal**
+
+* Try our best to get most things done for our part on Sunday meeting.
+* Add more CSS to beautify our app.
+
+**Next meeting**
+
+* Sunday, April 4th, 5:30 pm
