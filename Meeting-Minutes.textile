@@ -504,7 +504,7 @@ Mélina Deneuve (40153103)
 
 **Achieved**
 
-* Show our progress, what we have done in the past several days: (Profile page, Like feature, Final report, Final Presentation).
+* Showed our progress, what we have done in the past several days: (Profile page, Like feature, Final report, Final Presentation).
 * Discussed about the final report: Top components to pick, Class UML, Unit tests, Acceptance test, App architecture diagram, Comment on Github that confirms the acceptance test.
 
 **Goal**
