@@ -571,7 +571,9 @@ Tushar Raval (40124664)
 
 * Code clean-up
 * Finished writing Jest unit-tests
-
+* Fix Warnings from Chrome Console
+* Add CSS to beautify our app
+* Update the Follow function
 
 **Next meeting**
 
