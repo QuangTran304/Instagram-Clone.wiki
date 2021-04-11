@@ -486,11 +486,11 @@ Quang Tran (27740654)
 
 **Next meeting**
 
-* Wednesday, March 31rd, 8:30 pm
+* Wednesday, March 31st, 8:30 pm
 
 h2. MEETING 15: 
 
-Date : March 31th, 2021.      
+Date : March 31st, 2021.      
 Meeting time : 8:30 pm - 9:30 pm
 
 **Attendees** 
@@ -516,9 +516,9 @@ Mélina Deneuve (40153103)
 
 * Sunday, April 4th, 5:30 pm
 
-h2. MEETING 15: 
+h2. MEETING 16: 
 
-Date : March 31th, 2021.      
+Date : April 4th, 2021.      
 Meeting time : 8:30 pm - 9:30 pm
 
 **Attendees** 
@@ -548,3 +548,31 @@ Tushar Raval (40124664)
 **Next meeting**
 
 * Sunday, April 11th, 5:30 pm
+
+h2. MEETING 17: 
+
+Date : April 11th, 2021.      
+Meeting time : 5:30 pm - 6:50 pm
+
+**Attendees** 
+
+Anonna Chowdhury (40127606)
+Nareg Mouradian (40044254)
+Quang Tran (27740654)
+Tushar Raval (40124664)
+
+**Achieved**
+
+* Merged the 'Like' branch to 'Master'
+* Fixed Follow.js && follow.js file error
+* Jest testing quick review
+
+**Goal**
+
+* Code clean-up
+* Finished writing Jest unit-tests
+
+
+**Next meeting**
+
+* Next semester!
