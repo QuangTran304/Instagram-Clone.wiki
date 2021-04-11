@@ -563,9 +563,9 @@ Tushar Raval (40124664)
 
 **Achieved**
 
-* Merged the 'Like' branch to 'Master'
-* Fixed Follow.js && follow.js file error
-* Jest testing quick review
+* Solved merge conflicts  &&  merged the 'Like' branch to 'Master'
+* Fixed Follow.js  &&  follow.js file error in Github repo
+* Jest testing quick review  &&  discussion
 
 **Goal**
 
